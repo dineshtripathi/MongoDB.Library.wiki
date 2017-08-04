@@ -1,4 +1,1 @@
-`
-***
-`Welcome to the MongoDB.Library wiki!
-> 1. * _**### ### ## # **_
+[![BCH compliance](https://bettercodehub.com/edge/badge/dineshtripathi/MongoDB.Library?branch=master)](https://bettercodehub.com/)
